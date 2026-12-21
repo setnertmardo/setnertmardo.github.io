@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻在外做0_同人小说推荐_剧情解析与角色观察</title>
+<meta name="description" content="老攻在外做0主题品牌站，汇集同人小说推荐、剧情解析、角色关系观察与读者讨论，带你看懂攻受身份反转的故事魅力。">
+<meta name="keywords" content="老攻在外做0,同人小说,攻受反转,剧情解析,角色观察">
+<meta property="og:title" content="老攻在外做0_同人小说推荐_剧情解析与角色观察">
+<meta property="og:description" content="围绕老攻在外做0这一设定的同人阅读与解析站点，提供书单、人物观察与读者互动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://laogongzaizuo0.example.com/">
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-deep:#3a2fa8;
+  --brand-soft:#ece9ff;
+  --accent:#ff6f91;
+  --accent-soft:#ffe8ef;
+  --ink:#1c1a2e;
+  --ink-2:#4a4763;
+  --ink-3:#7b7896;
+  --line:#e2e0f0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,47,168,.10);
+  --shadow-hover:0 16px 40px rgba(58,47,168,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:1.6rem;height:1.6rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.8rem;font-weight:800;flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;padding:.45rem .8rem;cursor:pointer;
+}
+.nav{
+  display:flex;gap:.2rem;align-items:center;margin-left:auto;flex-wrap:wrap;
+}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{position:relative;display:flex;align-items:center;gap:.35rem}
+.search-box input{
+  width:11rem;padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,width .25s;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;width:13rem}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem .85rem;font-size:.86rem;cursor:pointer;white-space:nowrap;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(91,75,214,.28),transparent 62%),
+    radial-gradient(760px 400px at 92% 0%,rgba(255,111,145,.22),transparent 60%),
+    linear-gradient(180deg,#fbfaff,#f2f0fd);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b3315a;
+  font-size:.8rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;
+  letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{color:var(--brand);font-style:normal;position:relative}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:44rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.32)}
+.btn-primary:hover{background:var(--brand-deep);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(28,26,46,.82);
+  color:#fff;font-size:.82rem;padding:.45rem .85rem;border-radius:999px;
+  backdrop-filter:blur(6px);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+
+/* Section base */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:52rem}
+.section-head .tag{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1px;
+  text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.35rem 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip .count{opacity:.75;font-size:.78rem;margin-left:.25rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cfc9f7}
+.card h3{font-size:1.06rem;margin:.55rem 0 .5rem;line-height:1.45}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.card .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem}
+.pill{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.76rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+}
+.pill.hot{background:var(--accent-soft);color:#b3315a}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;margin-bottom:.2rem}
+.card-actions{display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.65rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;font-size:.8rem;padding:.32rem .7rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked:hover,.mini-btn.faved:hover{color:#fff}
+.card-actions .grow{flex:1}
+
+/* Featured story */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature-body h3{font-size:1.4rem;margin:.4rem 0 .8rem}
+.feature-body p{color:var(--ink-2)}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--ink-2);
+  font-size:.93rem;margin:1rem 0;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .ico{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq-item.open .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{margin:0 1.15rem 1.1rem}
+
+/* Stats strip */
+.strip{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#7a6bf0);
+  color:#fff;border-radius:22px;padding:2.2rem;margin:0 auto;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+  box-shadow:var(--shadow-hover);
+}
+.strip strong{display:block;font-size:1.8rem;line-height:1.2}
+.strip span{font-size:.86rem;opacity:.86}
+
+/* Comments */
+.comments{max-width:60rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;margin-bottom:.9rem;
+}
+.comment .who{font-weight:700;font-size:.94rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.comment .who small{color:var(--ink-3);font-weight:400}
+.comment p{margin:.4rem 0 .6rem;color:var(--ink-2);font-size:.93rem}
+.comment .c-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.hidden-comment{display:none}
+.more-comments{
+  display:block;width:100%;padding:.8rem;border-radius:12px;
+  border:1px dashed var(--brand);background:var(--brand-soft);color:var(--brand-deep);
+  font-weight:700;cursor:pointer;font-size:.93rem;
+}
+.more-comments:hover{background:#e0dbff}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:400;
+  box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,26,46,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:500;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-hover);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal .close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal .close:hover{background:var(--brand);color:#fff}
+
+/* Newsletter */
+.newsletter{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.newsletter h2{margin:0 0 .6rem;font-size:1.5rem}
+.newsletter p{color:var(--ink-2);margin:0}
+.newsletter form{display:flex;gap:.6rem;flex-wrap:wrap}
+.newsletter input{
+  flex:1;min-width:12rem;padding:.75rem 1rem;border-radius:12px;
+  border:1px solid var(--line);font-size:.95rem;
+}
+.newsletter input:focus{border-color:var(--brand);outline:none}
+.form-note{font-size:.82rem;color:var(--ink-3);margin-top:.5rem}
+
+/* Author section */
+.authors{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;
+  text-align:center;transition:transform .2s,box-shadow .2s;cursor:pointer;
+}
+.author-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.author-card img{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--brand-soft)}
+.author-card h3{margin:0 0 .25rem;font-size:.98rem}
+.author-card span{font-size:.82rem;color:var(--ink-3)}
+
+/* Footer */
+footer{background:var(--ink);color:#c9c6e0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#c9c6e0;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;color:#a9a5c6;max-width:22rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9d99bb;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:300;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:all .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* no results */
+.empty{
+  display:none;background:#fff;border:1px dashed var(--brand);border-radius:14px;
+  padding:1.6rem;text-align:center;color:var(--ink-2);margin-bottom:1rem;
+}
+.empty.show{display:block}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .authors{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .newsletter{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    margin-left:0;padding:.4rem 0;border-top:1px solid var(--line);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .search-box{width:100%;order:3;margin-top:.4rem}
+  .search-box input{width:100%;flex:1}
+  .search-box input:focus{width:100%}
+  .header-inner{gap:.6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{gap:1.1rem}
+  .strip{padding:1.5rem;border-radius:16px}
+  .strip strong{font-size:1.4rem}
+  .section-pad, section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .newsletter{padding:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="老攻在外做0 首页">
+      <span class="dot" aria-hidden="true">0</span>老攻在外做0
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#stories">精选书单</a>
+      <a href="#analysis">剧情解析</a>
+      <a href="#characters">人物观察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#discuss">读者讨论</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+    <div class="search-box">
+      <label for="searchInput" class="skip">搜索书单</label>
+      <input id="searchInput" type="search" placeholder="搜索书单或角色…" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">同人阅读 · 身份反转 · 关系观察</span>
+        <h1>老攻在外做0，<em>回家</em>还是他做主</h1>
+        <p class="lead">这里聚合围绕“老攻在外做0”设定的同人小说、短篇片段与深度解析。我们关注的是同一种关系里身份的流动：当强势的一方在外人面前落了位、回到熟悉的房间又换回主导姿态，故事真正好玩的，其实是两个人如何在来回切换中确认彼此的位置。书单按主题分好，解析尽量讲清人物动机，评论区留给读者交换看法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">浏览精选书单</a>
+          <a class="btn btn-ghost" href="#analysis">先看剧情解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statTitles">128</strong><span>收录书单</span></div>
+          <div><strong>46</strong><span>深度解析</span></div>
+          <div><strong>3,700+</strong><span>读者讨论</span></div>
+          <div><strong>每周</strong><span>更新两次</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的城市窗景，对应老攻在外做0故事里夜晚归家的场景" loading="lazy" width="900" height="675">
+        <span class="hero-badge">今夜推荐：归家换位</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Stories</span>
+        <h2>精选书单：老攻在外做0的不同写法</h2>
+        <p>同样是“老攻在外做0”，写出来的味道可以差得很远。下面按设定类型做了筛选，你可以点标签只看某一类，也可以直接搜索书名或角色名。每张卡片里的点赞和收藏是本地状态，刷新页面会还原。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="group" aria-label="书单标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部<span class="count">6</span></button>
+        <button class="chip" data-filter="都市" type="button">都市职场<span class="count">2</span></button>
+        <button class="chip" data-filter="校园" type="button">校园青春<span class="count">1</span></button>
+        <button class="chip" data-filter="星际" type="button">星际设定<span class="count">1</span></button>
+        <button class="chip" data-filter="娱乐圈" type="button">娱乐圈<span class="count">1</span></button>
+        <button class="chip" data-filter="古风" type="button">古风架空<span class="count">1</span></button>
+      </div>
+
+      <div class="empty" id="emptyResult">没有找到匹配的书单，换个关键词试试，比如“归家”“酒会”“家宴”。</div>
+
+      <div class="grid grid-3" id="storyGrid">
+        <article class="card" data-tags="都市" data-key="归家换位 都市职场 程与安 许归">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=70" alt="傍晚的公寓楼窗灯，归家换位故事的都市背景" loading="lazy" width="700" height="438">
+          <div class="meta"><span class="pill">都市</span><span>完结 · 32章</span></div>
+          <h3>归家换位</h3>
+          <p>程与安在公司一直接最难啃的项目，谈判桌上从不退半步；回到合租的房子，进门先把外套挂好、把称呼让给对方。故事把“外面一套、里面一套”写得细，重点落在两个人谁先开口说破的那一晚。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">312</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="grow"></span>
+            <button class="mini-btn share" type="button" data-title="归家换位">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-key="酒会之后 都市职场 林越 邵清明">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=70" alt="夜间接待酒会现场，酒会之后故事的场景之一" loading="lazy" width="700" height="438">
+          <div class="meta"><span class="pill hot">热门</span><span>连载 · 48章</span></div>
+          <h3>酒会之后</h3>
+          <p>林越的职位决定了他得在酒会上应酬到最后一杯，而邵清明总是在停车场等。两人之间关于“谁先低头”的对话写得很轻，一句玩笑就把立场点出来。连载中，最近几章开始回头解释他们最初是怎么定下这个约定的。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">487</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="grow"></span>
+            <button class="mini-btn share" type="button" data-title="酒会之后">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园" data-key="宿舍夜谈 校园青春 沈屿 陆时">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="大学校园里的走廊与书架，宿舍夜谈故事的场景" loading="lazy" width="700" height="438">
+          <div class="meta"><span class="pill">校园</span><span>完结 · 18章</span></div>
+          <h3>宿舍夜谈</h3>
+          <p>校园里的“强者”往往体现在篮球场和小组作业上，沈屿两样都拿得出手，却偏偏在宿舍熄灯后的说话声里变得安静。这个短篇把身份的切换写得很学生气：没有权力游戏，只有明早八点的课和一支没还的笔。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">246</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="grow"></span>
+            <button class="mini-btn share" type="button" data-title="宿舍夜谈">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="星际" data-key="舰桥之外 星际设定 斐然 柏尔">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="深空与地球弧线，舰桥之外故事的星际背景" loading="lazy" width="700" height="438">
+          <div class="meta"><span class="pill">星际</span><span>完结 · 27章</span></div>
+          <h3>舰桥之外</h3>
+          <p>斐然是战舰上最能扛事的那一位，命令清晰、判断果断；柏尔则负责在休整舱里提醒他慢一点。星际设定把“外面”具体化成公开频道与指挥日志，让身份反转这件事有了更硬的规则约束，也因此更有张力。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">198</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="grow"></span>
+            <button class="mini-btn share" type="button" data-title="舰桥之外">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="娱乐圈" data-key="镜头之外 娱乐圈 江砚 温言">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="摄影棚内的灯光与镜头，镜头之外故事的拍摄现场" loading="lazy" width="700" height="438">
+          <div class="meta"><span class="pill">娱乐圈</span><span>连载 · 21章</span></div>
+          <h3>镜头之外</h3>
+          <p>演员江砚在片场习惯照顾所有人，收工之后却把决定权交给温言。这篇写得最细的部分是花絮与正片的落差：同样一句台词，开机前和开机后说出来的语气完全不同，作者把这种差别当作人物关系的注脚。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">521</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="grow"></span>
+            <button class="mini-btn share" type="button" data-title="镜头之外">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古风" data-key="家宴归席 古风架空 顾景 谢宁">
+          <img src="https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&w=700&q=70" alt="古建筑檐角与灯笼，家宴归席故事的古风场景" loading="lazy" width="700" height="438">
+          <div class="meta"><span class="pill">古风</span><span>完结 · 40章</span></div>
+          <h3>家宴归席</h3>
+          <p>顾景在外是说一不二的掌事人，回府之后却主动把席上首座让出来。古风架空的好处是把“在外”和“在内”分得更清楚，礼数、座次、称呼都成了可以借用的细节，读起来节奏慢但耐看。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">364</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="grow"></span>
+            <button class="mini-btn share" type="button" data-title="家宴归席">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Analysis -->
+  <section id="analysis">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Analysis</span>
+        <h2>剧情解析：为什么“在外做0”这么耐读</h2>
+        <p>这个设定的吸引力不在标签本身，而在于它逼着作者去写“场合”和“关系”的差别。下面三篇解析分别从叙事结构、人物动机和读者期待三个角度切入。</p>
+      </div>
+
+      <div class="feature" style="margin-bottom:2.4rem">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="夜晚窗前阅读的人，对应剧情解析中的夜读与写作场景" loading="lazy" width="900" height="720">
+        </div>
+        <div class="feature-body">
+          <span class="pill">结构观察</span>
+          <h3>把“门”写成一件事：内外两套自我</h3>
+          <p>大多数写老攻在外做0的作品，真正的分水岭是一道门。门外他要维持能力、体面与判断力，门内他才允许自己被人安排、被人照顾。写到位的作品几乎都会反复刻画进门动作：换鞋、挂外套、松领口、把手机扣在桌上。这些动作不只是生活流水，而是把身份切换视觉化的手段。</p>
+          <p>结构上，这类故事常见的节奏是“外场展示—单独对话—归家场景—一次意外打乱”。意外往往是外人闯进私密领域，或者两边场合撞在同一天，于是此前小心翼翼维持的分工被迫公开讨论。这一句讨论，往往就是全文的转折。</p>
+          <div class="quote">“在外做0”不是失败，而是一种被双方共同同意、并且需要不断维护的默契；写它，就是在写默契如何被测试。</div>
+          <a class="btn btn-ghost" href="#discuss">到讨论区聊聊这个观点</a>
+        </div>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="pill">人物动机</span>
+          <h3>“愿意让”而不是“不得不让”</h3>
+          <p>合格的老攻在外做0设定，不会把处在下位写成被迫。作者需要提前给足理由：信任、补偿、偏爱，或者只是一段只属于两个人的历史。理由越具体，人物越立体；如果动机缺位，读者会把它误当成权力失衡。</p>
+        </article>
+        <article class="card">
+          <span class="pill">场景设计</span>
+          <h3>外场的“证据”越多，内场越好看</h3>
+          <p>商务晚宴、片区会议、拍摄通告、公开频道，这些外场给人物留下可被第三方观察的表现。外场越硬，门内那一点松动越有反差。很多作者会安排同事或下属无意中看到两种状态，制造既是笑点也是风险的情节。</p>
+        </article>
+        <article class="card">
+          <span class="pill">读者期待</span>
+          <h3>读者要的是确认，不是猎奇</h3>
+          <p>从讨论区的高频留言看，读者反复提到的词是“确定”“默契”“安心”。也就是说，吸引他们的不是一个猎奇的标签，而是两个人在身份来回切换之后依然站在同一侧。写到这里，故事就从设定变成了关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Characters -->
+  <section id="characters" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Characters</span>
+        <h2>人物观察：四种常见的老攻形象</h2>
+        <p>我们把书单里的人物按气质分了四类，点击卡片可查看这一类人物的共通写法与代表作品。分类不是评价高低，只是方便你找到更想读的那种。</p>
+      </div>
+
+      <div class="authors">
+        <div class="author-card" data-author="沉稳型" data-bio="外场表现稳定，很少解释自己；在家不喜欢被追问，更习惯直接行动。代表作品：归家换位、家宴归席。">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="沉稳型人物的侧脸肖像，对应沉稳型角色形象" loading="lazy" width="300" height="300">
+          <h3>沉稳型</h3>
+          <span>不动声色的那一类</span>
+        </div>
+        <div class="author-card" data-author="顾家型" data-bio="热衷把生活安排好，外场忙完立刻往家赶；在内场会主动把主导权让出来，因为他更在意两个人是否舒服。代表作品：酒会之后、镜头之外。">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=70" alt="顾家型人物的正面肖像，对应顾家型角色形象" loading="lazy" width="300" height="300">
+          <h3>顾家型</h3>
+          <span>把家放在最前面</span>
+        </div>
+        <div class="author-card" data-author="精英型" data-bio="决策快、控制欲适度，习惯用规则说话；正因如此，他在私下做出的让步更需要理由，也更容易成为情节核心。代表作品：舰桥之外、宿舍夜谈。">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="精英型人物的西装肖像，对应精英型角色形象" loading="lazy" width="300" height="300">
+          <h3>精英型</h3>
+          <span>规则感很强的人</span>
+        </div>
+        <div class="author-card" data-author="嘴硬型" data-bio="嘴上不认，行动上配合；往往带来最多对话戏和笑点，也最容易写出关系的成长。代表作品：镜头之外、酒会之后。">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70" alt="嘴硬型人物的侧身肖像，对应嘴硬型角色形象" loading="lazy" width="300" height="300">
+          <h3>嘴硬型</h3>
+          <span>话最少的那个其实最多</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strip -->
+  <section aria-label="站点数据">
+    <div class="container">
+      <div class="strip">
+        <div><strong>128</strong><span>收录书单</span></div>
+        <div><strong>46</strong><span>随笔解析</span></div>
+        <div><strong>9</strong><span>更新专题</span></div>
+        <div><strong>3,700+</strong><span>读者讨论</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>下面是读者问得最多的几个问题，点击标题展开全文。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">“老攻在外做0”具体指什么设定？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>它描述的是一种身份流动的关系：某个人在公开场合、工作环境里保持强势与主导，回到私密空间后主动让对方掌握节奏。关键在于“主动”和“约定”，而不是单方面的服从。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">书单里的故事都是虚构的吗？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>是的。页面收录的篇目均为虚构创作，人物、机构与情节由创作者设定，本站只做整理、标签筛选与阅读指引，并附上简要评述。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">怎么找到自己想要的类型？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>可以先点书单区的标签筛选，比如只看“都市职场”或“星际设定”；也可以用顶部搜索框输入角色名、场景词或主题词，例如“家宴”“酒会”“归家”，结果会即时过滤。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">站内收藏和点赞会保存吗？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>目前的点赞与收藏是页面内的即时状态，刷新后会还原。它们的作用是帮助你标记正在关注的书单，方便阅读时快速回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">如何推荐自己的作品？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>可以在讨论区留下简介与关键词，或通过页面底部的投稿入口提交。我们会按主题归类，合适的篇目会加入下一期书单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discuss -->
+  <section id="discuss">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Discuss</span>
+        <h2>读者讨论：一句话说说你喜欢的切换瞬间</h2>
+        <p>讨论区展示的是近期的精选留言，点击“展开更多留言”可以看到更多观点，也欢迎在下方表单里留下你的看法。</p>
+      </div>
+
+      <div class="comments" id="commentList">
+        <div class="comment">
+          <div class="who">阿衡 <small>2026-11-28 · 来自移动端</small></div>
+          <p>最喜欢的是进门那一刻的安静。作者不写台词，只写他把钥匙放在哪里、把外套挂在哪一边，你就知道这个人已经切回家里那一面了。</p>
+          <div class="c-actions"><button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">56</b></button><button class="mini-btn share" type="button" data-title="阿衡的留言">分享</button></div>
+        </div>
+        <div class="comment">
+          <div class="who">林不困 <small>2026-11-25</small></div>
+          <p>读到酒会之后那一段，我反而觉得最狠的不是身份反转，是他始终坚持自己挑的场合。要写就写这种自觉的让渡，不是糊里糊涂就被安排了。</p>
+          <div class="c-actions"><button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">74</b></button><button class="mini-btn share" type="button" data-title="林不困的留言">分享</button></div>
+        </div>
+        <div class="comment">
+          <div class="who">小满 <small>2026-11-21</small></div>
+          <p>宿舍夜谈那种把大事写小的处理很舒服，没有组织没有酒局，就是熄灯后的一通碎念，但你能感觉到这个人在外头是真能扛事的。</p>
+          <div class="c-actions"><button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">41</b></button><button class="mini-btn share" type="button" data-title="小满的留言">分享</button></div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="who">南方的雨 <small>2026-11-18</small></div>
+          <p>星际那篇把公开频道写成“外场证据”，这个设计很好，因为读者能明确看到他对外和对内说话方式的差别，不需要作者另写解释。</p>
+          <div class="c-actions"><button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">33</b></button><button class="mini-btn share" type="button" data-title="南方的雨的留言">分享</button></div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="who">旧钟表 <small>2026-11-15</small></div>
+          <p>家宴归席的座次细节越读越有意思，古风这一挂可写的东西太多了，光是称呼的变化就能撑起来一整场戏。</p>
+          <div class="c-actions"><button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">28</b></button><button class="mini-btn share" type="button" data-title="旧钟表的留言">分享</button></div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="who">半只鹤 <small>2026-11-11</small></div>
+          <p>希望多出一些两位都在同一行业、外场会互相碰见的故事。现在大多是单方面在外强势，双强在公开场合互相打掩护的写法我还没看够。</p>
+          <div class="c-actions"><button class="mini-btn like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="num">19</b></button><button class="mini-btn share" type="button" data-title="半只鹤的留言">分享</button></div>
+        </div>
+      </div>
+      <button class="more-comments" id="moreComments" type="button">展开更多留言</button>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe">
+    <div class="container">
+      <div class="newsletter">
+        <div>
+          <h2>订阅更新，不错过下一次书单</h2>
+          <p>每周二、周五更新，一次推送一到两篇新收录书单与一篇解析。只发与“老攻在外做0”这一主题相关的内容，不做其他推送。</p>
+          <p class="form-note">提交后我们会在页面内给出确认提示，邮箱仅用于订阅通知。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="subEmail" class="skip">订阅邮箱</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>老攻在外做0</h4>
+        <p>一个围绕身份流动关系展开的同人阅读站点，做书单整理、剧情解析与读者讨论。内容均为虚构创作推荐，不含任何现实指向。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#stories">精选书单</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+          <li><a href="#characters">人物观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <ul>
+          <li><a href="#stories">都市职场</a></li>
+          <li><a href="#stories">校园青春</a></li>
+          <li><a href="#stories">星际设定</a></li>
+          <li><a href="#stories">古风架空</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与我们</h4>
+        <ul>
+          <li><a href="#discuss">读者讨论</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><button class="mini-btn" id="submitEntry" type="button" style="background:transparent;border-color:rgba(255,255,255,.3);color:#c9c6e0">投稿入口</button></li>
+          <li><button class="mini-btn" id="reportBtn" type="button" style="background:transparent;border-color:rgba(255,255,255,.3);color:#c9c6e0">内容反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老攻在外做0 · 同人阅读与角色观察站</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://laogongzaizuo0.example.com/#website",
+      "url":"https://laogongzaizuo0.example.com/",
+      "name":"老攻在外做0",
+      "description":"围绕老攻在外做0设定的同人书单、剧情解析与读者讨论站点。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://laogongzaizuo0.example.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://laogongzaizuo0.example.com/#brand",
+      "name":"老攻在外做0",
+      "description":"同人阅读与身份反转关系观察品牌站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"“老攻在外做0”具体指什么设定？",
+          "acceptedAnswer":{"@type":"Answer","text":"它描述的是一种身份流动的关系：某个人在公开场合保持强势与主导，回到私密空间后主动让对方掌握节奏，关键在主动与约定。"}
+        },
+        {
+          "@type":"Question",
+          "name":"书单里的故事都是虚构的吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"是的，页面收录的篇目均为虚构创作，本站只做整理、标签筛选与阅读指引。"}
+        },
+        {
+          "@type":"Question",
+          "name":"怎么找到自己想要的类型？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以使用书单区的标签筛选，也可以用顶部搜索框输入角色名、场景词或主题词，结果会即时过滤。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Modal
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // Likes & favs
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var v = parseInt(num.textContent, 10) || 0;
+      num.textContent = liked ? v + 1 : Math.max(0, v - 1);
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    }
+    if(btn.classList.contains('fav')){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏，刷新后不保留' : '已取消收藏');
+    }
+    if(btn.classList.contains('share')){
+      var title = btn.getAttribute('data-title') || '老攻在外做0';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText('《' + title + '》· 老攻在外做0').then(function(){
+          showToast('已复制分享内容：' + title);
+        }, function(){ showToast('分享提示：' + title); });
+      } else {
+        showToast('分享提示：' + title);
+      }
+    }
+  });
+
+  // Tag filter
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var emptyResult = document.getElementById('emptyResult');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var okKw = !kw || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyResult.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选书单');
+    } else {
+      showToast('请输入书名、角色名或场景词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var a = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  // Comments expand
+  var moreBtn = document.getElementById('moreComments');
+  var hiddenComments = document.querySelectorAll('.hidden-comment');
+  var expanded = false;
+  moreBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    hiddenComments.forEach(function(c){
+      c.style.display = expanded ? 'block' : 'none';
+    });
+    moreBtn.textContent = expanded ? '收起更多留言' : '展开更多留言';
+    if(expanded) showToast('已展开更多读者留言');
+  });
+
+  // Author modal
+  document.querySelectorAll('.author-card').forEach(function(card){
+    function openAuthor(){
+      var name = card.getAttribute('data-author');
+      var bio = card.getAttribute('data-bio');
+      openModal(name + '人物观察', '<p>' + bio + '</p><p style="color:#7b7896;font-size:.85rem">以上分类基于站内书单中出现频率较高的写法整理，供阅读时参考。</p>');
+    }
+    card.addEventListener('click', openAuthor);
+    card.setAttribute('tabindex','0');
+    card.setAttribute('role','button');
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openAuthor(); }
+    });
+  });
+
+  // Submit entry modal
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    openModal('投稿入口', '<p>欢迎推荐与“老攻在外做0”主题相关的原创同人作品。请在投稿时附上：篇名、主要人物、场景关键词（如归家、酒会、家宴）、预计篇幅与简介。</p><p>合适的稿件会进入下一期书单，我们会按设定类型分类并标注发布时间。</p>');
+  });
+
+  // Report modal
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '<p>如果发现书单信息有误、解析对人物理解有明显偏差，或希望我们补充某一类设定，请在讨论区留言并注明具体篇目。</p><p>我们会在每周更新时集中处理反馈，并在相应篇目的简介中补充说明。</p>');
+  });
+
+  // Newsletter
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') < 1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，更新已推送到 ' + email);
+    this.reset();
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav highlight
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var isActive = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', !!isActive);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
